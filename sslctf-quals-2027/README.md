@@ -2,9 +2,10 @@
 
 | | |
 |---|---|
+| **Даты** | 28.11.2026 |
 | **Формат флага** | `SSL_CTF{...}` |
 | **Решено** | 11 тасок |
-| **Райтапов в репозитории** | 4 из 11 |
+| **Райтапов в репозитории** | 11 из 11 |
 
 ## Райтапы
 
@@ -14,12 +15,13 @@
 | [Рюкзак](rucksack.md) | citr0n | ppc | hard | 973 | LLL/BKZ-36 для subset-sum и SHA-256-поток |
 | [Последний шанс](last-chance.md) | citr0n | reverse | hard | 999 | Изолированная VM, `ptrace`-трассировка verifier и восстановление SquashFS |
 | [beer_market](beer-market.md) | citr0n | pwn | hard | 1000 | Heap overflow, утечки, tcache poisoning и `free@GOT` → `system` |
-
-## Остальные решённые таски
-
-В L.A.R.P. отмечены решёнными, но воспроизводимый путь пока не опубликован: `baby-rev`, `baby-crypto`, `baby-forensics`, `baby-pwn`, `baby-rop`, `Troika`, `Afterglow`.
-
-CTFd больше не отдаёт детали challenge после завершения соревнования (ответ API: HTTP 403, `SSLCTF QUALS 2027 has ended`). Для пяти `baby-*` недостающие challenge-файлы не сохранились локально; для `Troika` и `Afterglow` недостаточно сохранённых материалов решения для честного воспроизведения. Райтапы появятся после получения исходных файлов и/или полного solve-пути; выводы не выдумывались.
+| [baby-crypto](baby-crypto.md) | anci31d | crypto | easy | 1000 | Модуль — известное RSA-250; факторизация из FactorDB и OAEP-расшифровка |
+| [baby-forensics](baby-forensics.md) | anci31d | forensics | easy | 1000 | Реassembly протокола `SFT1` из pcap и XOR-ключ по сигнатуре PNG |
+| [baby-pwn](baby-pwn.md) | anci31d | pwn | easy | 1000 | Переполнение стека без canary → переход на неиспользуемую win-функцию |
+| [baby-rop](baby-rop.md) | anci31d | pwn | easy | 1000 | ROP-цепочка из трёх `pop`-гаджетов с вызовом `grant_access` |
+| [baby-rev](baby-rev.md) | anci31d | reverse | easy | 1000 | Инверсия табличной проверки перестановка/XOR/сложение |
+| [Troika](troika.md) | anci31d | crypto | hard | — | Логарифмическая производная в GF(3): линейные системы по разрядам `d_i` |
+| [Afterglow](afterglow.md) | anci31d | hardware | medium | — | Накопление точек PPI по окнам послесвечения P7-фосфора |
 
 ---
 
